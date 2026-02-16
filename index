@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Week 5 Style Guide</title>
+
+  <!-- External stylesheet (required) -->
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- OPTIONAL: If you used Google Fonts last week, keep these.
+       If you used different fonts, swap the link + font-family names in CSS. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <header id="pageHeader">
+    <h1>Week 5 Style Guide</h1>
+    <p class="muted">
+      Colors + fonts used in last week’s assignment (and how to reuse them consistently).
+    </p>
+  </header>
+
+  <main class="container">
+    <!-- Fonts -->
+    <section class="card">
+      <h2>Fonts</h2>
+
+      <ul class="list">
+        <li><strong>Headings:</strong> Montserrat (fallback: Arial, sans-serif)</li>
+        <li><strong>Body:</strong> Roboto (fallback: Arial, sans-serif)</li>
+      </ul>
+
+      <div class="grid2">
+        <div class="sample">
+          <h3 class="font-heading">Heading Sample (Montserrat)</h3>
+          <p class="font-heading">
+            The quick brown fox jumps over the lazy dog. 0123456789
+          </p>
+        </div>
+
+        <div class="sample">
+          <h3 class="font-body">Body Sample (Roboto)</h3>
+          <p class="font-body">
+            The quick brown fox jumps over the lazy dog. 0123456789
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Colors -->
+    <section class="card">
+      <h2>Colors</h2>
+      <p class="muted">Hex codes + where each color was used last week.</p>
+
+      <div class="colors">
+        <div class="swatch">
+          <div class="chip bg-primary"></div>
+          <div>
+            <p><strong>Primary</strong>: <code>#1D4ED8</code></p>
+            <p class="muted">Used for: header background, links, buttons</p>
+          </div>
+        </div>
+
+        <div class="swatch">
+          <div class="chip bg-accent"></div>
+          <div>
+            <p><strong>Accent</strong>: <code>#F59E0B</code></p>
+            <p class="muted">Used for: highlights, badges, callouts</p>
+          </div>
+        </div>
+
+        <div class="swatch">
+          <div class="chip bg-bg"></div>
+          <div>
+            <p><strong>Background</strong>: <code>#F8FAFC</code></p>
+            <p class="muted">Used for: page background</p>
+          </div>
+        </div>
+
+        <div class="swatch">
+          <div class="chip bg-surface"></div>
+          <div>
+            <p><strong>Surface</strong>: <code>#FFFFFF</code></p>
+            <p class="muted">Used for: cards/containers</p>
+          </div>
+        </div>
+
+        <div class="swatch">
+          <div class="chip bg-text"></div>
+          <div>
+            <p><strong>Text</strong>: <code>#0F172A</code></p>
+            <p class="muted">Used for: main text</p>
+          </div>
+        </div>
+
+        <div class="swatch">
+          <div class="chip bg-muted"></div>
+          <div>
+            <p><strong>Muted Text</strong>: <code>#64748B</code></p>
+            <p class="muted">Used for: secondary text, captions</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="note">
+        <p><strong>Quick usage example:</strong></p>
+        <p>
+          Links use the Primary color, and this
+          <span class="badge">badge</span> uses the Accent color.
+        </p>
+      </div>
+    </section>
+
+    <!-- Rules -->
+    <section class="card">
+      <h2>Style Rules (Simple)</h2>
+      <ul class="list">
+        <li>Use Montserrat for headings only.</li>
+        <li>Use Roboto for paragraphs and lists.</li>
+        <li>Primary color for actions (links/buttons).</li>
+        <li>Accent color only for highlights (don’t overuse).</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="muted">Week 5 • Style Guide • Repo: Week5StyleGuide</p>
+  </footer>
+</body>
+</html>
+<body>
+    
+</body>{
+  margin: 0;
+  font-family: var(--font-body);
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.5;
+}
+#pageHeader <h1></h1>{
+  6px 0;
+  font-family: var(--font-heading);
+  letter-spacing: 0.3px;
